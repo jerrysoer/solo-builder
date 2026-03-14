@@ -1,5 +1,5 @@
 ---
 description: "Activate the Head of Security persona for scanning, hardening, and threat modeling"
 ---
-# /solo-builder:vibesec
+# /solo:vibesec
 Activate the VibeSec skill.
